@@ -1,0 +1,4 @@
+*.xml
+*.dsn
+.DS_Store
+fp-info-cache
